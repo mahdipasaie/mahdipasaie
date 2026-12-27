@@ -18,6 +18,6 @@ I use numerical models to study how fluid flow and heat and mass transfer shape 
 
 ## Tools
 
-Python · FEniCS · NumPy · Matplotlib · Jupyter
+Python · C++ · FEniCS · FEniCSx · MOOSE · OpenFOAM · Gmsh · MPI · PETSc · NumPy · Matplotlib · Jupyter
 
 [LinkedIn](https://www.linkedin.com/in/mahdi-pashaei-82b0b2202/)
