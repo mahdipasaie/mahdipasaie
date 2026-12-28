@@ -13,6 +13,7 @@ I use numerical models to study how fluid flow and heat and mass transfer shape 
 
 ## Other simulations
 
+- [Thermomechanical fracture in through-silicon vias](https://github.com/mahdipasaie/tsv-thermomechanical-fracture) — Modeling oxide cracking and interface delamination under thermal loading with phase-field and cohesive zone methods.
 - [Thermal stress in through-silicon vias](https://github.com/mahdipasaie/tsv-thermoelastic-fem) — Computing displacement and stress in semiconductor packaging with FEniCSx.
 - [CSTR thermal runaway](https://github.com/mahdipasaie/cstr-thermal-runaway-simulation) — Comparing numerical methods for simulating thermal runaway in a stirred-tank reactor.
 
