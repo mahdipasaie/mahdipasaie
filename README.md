@@ -2,7 +2,7 @@
 
 **Computational Engineering & Scientific Computing**
 
-I use numerical models to study how fluid flow and heat and mass transfer shape engineering processes. My interests also include chemical reactor simulation, process dynamics, and control.
+I use numerical models to study how fluid flow and heat and mass transfer shape engineering processes.
 
 ## Selected projects
 
